@@ -1,0 +1,5 @@
+reconciliation_status,total_orders,expected_value,recorded_payments,total_difference
+Matched,96178,15369539.72,15369539.06,-0.66
+Above expected,260,40010.66,43041.88,3031.22
+Below expected,39,10079.91,9880.83,-199.08
+Missing payment,1,143.46,0.00,-143.46
